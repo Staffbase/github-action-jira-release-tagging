@@ -755,17 +755,17 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@mswjs/interceptors@^0.44.0":
-  version "0.44.0"
-  resolved "https://registry.yarnpkg.com/@mswjs/interceptors/-/interceptors-0.44.0.tgz#20055ab61c6937d6146ecd3c053f939b14970bca"
-  integrity sha512-IYHevRStF4ijM20GI9c9Ndhw483NSAjCydQhUr4/zIB0BNLsTVw3vFAxTo6TlvX4QnV60wEHttUa9539TTAq+A==
+"@mswjs/interceptors@^0.45.11":
+  version "0.45.14"
+  resolved "https://registry.yarnpkg.com/@mswjs/interceptors/-/interceptors-0.45.14.tgz#e404e7b69ce175f80b267f3569733d194e0d0bf3"
+  integrity sha512-2y8lEnhEKzgxSoALB7ibIPpUJ68YqWmvGjYO2D6Z4dAmMAr7kG9Poh6HiW1poT+okHGSr6LgsbqO8rDDH7MsSg==
   dependencies:
     "@open-draft/until" "^3.0.1"
     "@types/debug" "^4.1.13"
     debug "^4.4.3"
     is-node-process "^1.2.0"
     outvariant "^1.4.3"
-    rettime "^0.11.11"
+    rettime "^0.11.12"
 
 "@napi-rs/wasm-runtime@^1.1.4":
   version "1.2.4"
@@ -2248,12 +2248,12 @@ natural-compare@^1.4.0:
   resolved "https://registry.yarnpkg.com/natural-compare/-/natural-compare-1.4.0.tgz#4abebfeed7541f2c27acfb29bdbbd15c8d5ba4f7"
   integrity sha1-Sr6/7tdUHywnrPspvbvRXI1bpPc=
 
-nock@15.0.5:
-  version "15.0.5"
-  resolved "https://registry.yarnpkg.com/nock/-/nock-15.0.5.tgz#b838af589022c430550069ab1dbc63b7b60e6299"
-  integrity sha512-nVeuZGS2we1PyvqbW082Qj0EB4bd//6pZk/zOPDlaTPU72qcWrqfHg3kx9JcBcH1fJxwJHjmsfuQ4mss42su4w==
+nock@15.0.6:
+  version "15.0.6"
+  resolved "https://registry.yarnpkg.com/nock/-/nock-15.0.6.tgz#1939705a29b9e8bb22659f974eb02c1f4e37403c"
+  integrity sha512-eyOJ1wemcgJZ+PQC3lecfF3gQc2SAmGlQ4mHGfFXcOa/+7v0qjnX+ft/NV2F+4vCwzkXZqik3gS6ZIjh+QcigQ==
   dependencies:
-    "@mswjs/interceptors" "^0.44.0"
+    "@mswjs/interceptors" "^0.45.11"
 
 node-addon-api@^7.0.0:
   version "7.1.1"
@@ -2425,10 +2425,10 @@ resolve-from@^5.0.0:
   resolved "https://registry.yarnpkg.com/resolve-from/-/resolve-from-5.0.0.tgz#c35225843df8f776df21c57557bc087e9dfdfc69"
   integrity sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw==
 
-rettime@^0.11.11:
-  version "0.11.12"
-  resolved "https://registry.yarnpkg.com/rettime/-/rettime-0.11.12.tgz#db50d2baf9178ed64615909a424222a7e59e7ba4"
-  integrity sha512-5ExtR1ppiDBQkVoPw5NAqdbfH4Iq2VOmQKHMtUoaFxA9bo2krzFYBtyq6K40xxbYp+2w/YOr6D+1ToF6tTN53A==
+rettime@^0.11.12:
+  version "0.11.13"
+  resolved "https://registry.yarnpkg.com/rettime/-/rettime-0.11.13.tgz#041bd7f05a0af051b66ecdb25dedaabc4711e10a"
+  integrity sha512-kzDWDmrxn6KPqqyFaBcXtV+GzaUzgYulSrWBetyxsPZjlXabWoeg3uZJU+zK/TnFUtkWC2Yw7J/VAWYnzy0tRA==
 
 safe-buffer@~5.1.1:
   version "5.1.2"
