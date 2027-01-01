@@ -755,10 +755,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@mswjs/interceptors@^0.45.11":
-  version "0.45.14"
-  resolved "https://registry.yarnpkg.com/@mswjs/interceptors/-/interceptors-0.45.14.tgz#e404e7b69ce175f80b267f3569733d194e0d0bf3"
-  integrity sha512-2y8lEnhEKzgxSoALB7ibIPpUJ68YqWmvGjYO2D6Z4dAmMAr7kG9Poh6HiW1poT+okHGSr6LgsbqO8rDDH7MsSg==
+"@mswjs/interceptors@^0.45.14":
+  version "0.45.16"
+  resolved "https://registry.yarnpkg.com/@mswjs/interceptors/-/interceptors-0.45.16.tgz#3bfa7a43cd91774a9ed11414247e93448249e5a3"
+  integrity sha512-OHIAaRTqvQcYe1NUvVS18qJh77oDeuXxylu+2ND65KinKxn4sPdYkKKjs/6XCj3Y03/mVnCzMJLQ2koQw0M3mQ==
   dependencies:
     "@open-draft/until" "^3.0.1"
     "@types/debug" "^4.1.13"
@@ -2248,12 +2248,12 @@ natural-compare@^1.4.0:
   resolved "https://registry.yarnpkg.com/natural-compare/-/natural-compare-1.4.0.tgz#4abebfeed7541f2c27acfb29bdbbd15c8d5ba4f7"
   integrity sha1-Sr6/7tdUHywnrPspvbvRXI1bpPc=
 
-nock@15.0.6:
-  version "15.0.6"
-  resolved "https://registry.yarnpkg.com/nock/-/nock-15.0.6.tgz#1939705a29b9e8bb22659f974eb02c1f4e37403c"
-  integrity sha512-eyOJ1wemcgJZ+PQC3lecfF3gQc2SAmGlQ4mHGfFXcOa/+7v0qjnX+ft/NV2F+4vCwzkXZqik3gS6ZIjh+QcigQ==
+nock@15.0.7:
+  version "15.0.7"
+  resolved "https://registry.yarnpkg.com/nock/-/nock-15.0.7.tgz#01684e9bc279bc91f0f7992264bbe7e6b042287c"
+  integrity sha512-BH7UHCRo/zHX0PT0oyz6RH0KZwkYo6TiSF5eJ3gg8lrvtSW6aKiNAXTmWUbHxmjMfvvrTT0ygl7/WM15XoAthg==
   dependencies:
-    "@mswjs/interceptors" "^0.45.11"
+    "@mswjs/interceptors" "^0.45.14"
 
 node-addon-api@^7.0.0:
   version "7.1.1"
